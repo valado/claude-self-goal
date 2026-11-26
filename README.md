@@ -1,5 +1,9 @@
 # claude-self-goal
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/Windy3f3f3f3f/claude-self-goal/version.svg)](https://yarkr.com/arks/windy3f3f3f3f/claude-self-goal)
+<!-- yarkr:badges:end -->
+
 简体中文 · [English](./README.en.md)
 
 让正在运行的 Claude Code 会话给自己设一个原生 `/goal`——不用人敲，交互式、tmux、还是后台会话都能用。
@@ -94,3 +98,35 @@ RUN_CLAUDE_INTEGRATION=1 ./run-tests.sh   # 再跑两条端到端集成（tiocst
 ## 许可证
 
 MIT，见 [`LICENSE`](LICENSE)。
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/windy3f3f3f3f/claude-self-goal) as the ark [windy3f3f3f3f/claude-self-goal](https://yarkr.com/arks/windy3f3f3f3f/claude-self-goal), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync windy3f3f3f3f/claude-self-goal
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:windy3f3f3f3f/claude-self-goal/self-goal
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add windy3f3f3f3f/claude-self-goal
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/windy3f3f3f3f/claude-self-goal`.
+<!-- yarkr:install:end -->
